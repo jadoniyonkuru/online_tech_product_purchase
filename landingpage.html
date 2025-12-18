@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechGadget Pro - Premium Tech Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header id="header">
+        <div class="header-container">
+            <img id="header-img" src="https://cdn-icons-png.flaticon.com/512/3095/3095113.png" alt="TechGadget Pro Logo">
+            <h1>TechGadget Pro</h1>
+            <nav id="nav-bar">
+                <a href="#features" class="nav-link"><i class="fas fa-star"></i> Features</a>
+                <a href="#video-section" class="nav-link"><i class="fas fa-play-circle"></i> Demo</a>
+                <a href="#pricing" class="nav-link"><i class="fas fa-tags"></i> Pricing</a>
+                <a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Next-Generation Smart Devices</h2>
+                <p>Experience the future of technology with our cutting-edge gadgets designed for modern living</p>
+                <form id="form" action="https://www.freecodecamp.com/email-submit" method="post">
+                    <input type="email" id="email" name="email" placeholder="Enter your email address for updates" required>
+                    <input type="submit" id="submit" value="Get Started">
+                </form>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <h2><i class="fas fa-cogs"></i> Premium Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-bolt fa-3x"></i>
+                    <h3>Ultra-Fast Performance</h3>
+                    <p>Powered by the latest processors for seamless multitasking and lightning-speed response.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-battery-full fa-3x"></i>
+                    <h3>All-Day Battery</h3>
+                    <p>Advanced battery technology that keeps you powered through your busiest days.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt fa-3x"></i>
+                    <h3>Military-Grade Durability</h3>
+                    <p>Built to withstand drops, spills, and extreme conditions with premium materials.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-camera fa-3x"></i>
+                    <h3>Pro Camera System</h3>
+                    <p>Professional-grade photography with AI-enhanced imaging and 4K video recording.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="video-section" class="video-section">
+            <h2><i class="fas fa-play-circle"></i> Product Demo</h2>
+            <div class="video-container">
+                <iframe id="video" width="560" height="315" src="https://www.youtube.com/embed/9e1nPyHXCFQ" 
+                        title="Product Demonstration" frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing">
+            <h2><i class="fas fa-tags"></i> Pricing Plans</h2>
+            <div class="pricing-cards">
+                <div class="price-card">
+                    <h3>Basic</h3>
+                    <div class="price">$299<span>/unit</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Standard Features</li>
+                        <li><i class="fas fa-check"></i> 1 Year Warranty</li>
+                        <li><i class="fas fa-check"></i> Basic Support</li>
+                        <li><i class="fas fa-times"></i> Premium Accessories</li>
+                    </ul>
+                    <button class="select-btn">Select Plan</button>
+                </div>
+                <div class="price-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>Pro</h3>
+                    <div class="price">$499<span>/unit</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> All Basic Features</li>
+                        <li><i class="fas fa-check"></i> 2 Year Warranty</li>
+                        <li><i class="fas fa-check"></i> Priority Support</li>
+                        <li><i class="fas fa-check"></i> Premium Accessories</li>
+                    </ul>
+                    <button class="select-btn">Select Plan</button>
+                </div>
+                <div class="price-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">$899<span>/unit</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> All Pro Features</li>
+                        <li><i class="fas fa-check"></i> Lifetime Warranty</li>
+                        <li><i class="fas fa-check"></i> 24/7 Dedicated Support</li>
+                        <li><i class="fas fa-check"></i> Custom Branding</li>
+                    </ul>
+                    <button class="select-btn">Select Plan</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2><i class="fas fa-envelope"></i> Stay Connected</h2>
+            <p>Subscribe to our newsletter for the latest updates and exclusive offers</p>
+            <form id="contact-form" action="https://www.freecodecamp.com/email-submit" method="post">
+                <div class="form-group">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </div>
+            </form>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook fa-2x"></i></a>
+                <a href="#"><i class="fab fa-twitter fa-2x"></i></a>
+                <a href="#"><i class="fab fa-instagram fa-2x"></i></a>
+                <a href="#"><i class="fab fa-youtube fa-2x"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2023 TechGadget Pro. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
